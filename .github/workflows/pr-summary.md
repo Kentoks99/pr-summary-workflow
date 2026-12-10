@@ -26,6 +26,7 @@ permissions:
   pull-requests: read
   copilot-requests: none
 engine: copilot
+model: gpt-5.6-luna
 checkout: false
 network: defaults
 max-turns: 8

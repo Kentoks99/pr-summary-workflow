@@ -18,6 +18,8 @@ Eligible runs for the same PR are queued rather than cancelled by newer events. 
 
 ## Edit the workflow
 
+The workflow pins `gpt-5.6-luna` to bypass automatic model routing. If the model is no longer available to the Copilot token owner, select another model available to that account.
+
 Edit [the Markdown definition](.github/workflows/pr-summary.md), then regenerate the lock file:
 
 ```sh
