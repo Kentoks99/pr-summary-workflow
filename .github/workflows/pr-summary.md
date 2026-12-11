@@ -25,8 +25,10 @@ permissions:
   contents: read
   pull-requests: read
   copilot-requests: none
-engine: copilot
-model: gpt-5.6-luna
+engine:
+  id: copilot
+  model: gpt-5.6-luna
+  fallback-models: [mai-code-1.1-flash, claude-haiku-4.5]
 checkout: false
 network: defaults
 max-turns: 8
