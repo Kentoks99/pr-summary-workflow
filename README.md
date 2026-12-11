@@ -20,6 +20,8 @@ Eligible runs for the same PR are queued rather than cancelled by newer events. 
 
 The workflow pins `gpt-4.1` to bypass automatic model routing. If Copilot rejects the pin, select a model that supports inference with the token owner's Copilot plan; appearing in the model catalog alone does not guarantee inference access.
 
+The GitHub tool can read unmerged PR diffs only within `kentoks99/pr-summary-workflow`. If you copy this workflow to another repository, update `tools.github.allowed-repos` to that repository's lowercase `owner/name`.
+
 Edit [the Markdown definition](.github/workflows/pr-summary.md), then regenerate the lock file:
 
 ```sh

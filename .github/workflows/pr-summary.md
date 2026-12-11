@@ -32,9 +32,14 @@ network: defaults
 max-turns: 8
 timeout-minutes: 10
 tools:
+  bash: false
+  cli-proxy: false
   github:
     toolsets: [pull_requests]
+    allowed: [pull_request_read]
     read-only: true
+    allowed-repos: [kentoks99/pr-summary-workflow]
+    min-integrity: none
 safe-outputs:
   github-token: ${{ secrets.GITHUB_TOKEN }}
   report-failure-as-issue: false
